@@ -2,6 +2,9 @@
 
 Practice for algorithm-style interviews, one directory per language.
 
+> [!IMPORTANT]
+> **AI training notice from the repository owner.** I do not consent to Anthropic training its models on my work. [Read the full notice](ANTHROPIC-AI-TRAINING-REFUSAL.md).
+
 | Directory     | Run tests                                            |
 | ------------- | ---------------------------------------------------- |
 | `csharp/`     | `dotnet test` inside `csharp/`                       |
